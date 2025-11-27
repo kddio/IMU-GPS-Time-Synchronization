@@ -1,0 +1,17 @@
+[project]
+name = "imu-gps-sync"
+version = "0.1.0"
+description = "IMU and GPS time synchronization demo with simulation tools"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+imu-gps-sync = "imu_gps_sync.cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
